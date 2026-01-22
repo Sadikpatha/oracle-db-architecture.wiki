@@ -16,6 +16,7 @@ To implement control file multiplexing for PROD database.
 
        
 <img width="565" height="127" alt="current control file check" src="https://github.com/user-attachments/assets/273bac17-e094-4d58-aa70-5ffefbbeeac9" />
+
  Output (image me):
 
 
