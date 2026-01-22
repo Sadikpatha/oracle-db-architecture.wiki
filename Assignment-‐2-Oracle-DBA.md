@@ -34,3 +34,14 @@ cp /u01/app/oracle/prod/control01.ctl \
 
 <img width="1257" height="27" alt="step 4 control file copy " src="https://github.com/user-attachments/assets/c0867fd9-a53f-467c-975c-1cc39a9f5c9a" />
 
+## Step 5: Update control_files parameter
+
+<img width="622" height="125" alt="step 5 " src="https://github.com/user-attachments/assets/4e8f747d-ca7c-4e26-ab13-bbff2a93ab8c" />
+
+## Step 6: Startup database
+startup;
+
+## Step 7: Verification
+select name from v$controlfile;
+
+<img width="673" height="162" alt="step 7" src="https://github.com/user-attachments/assets/f34c4428-010f-4775-89b5-a6f61faa4470" />
