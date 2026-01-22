@@ -48,3 +48,11 @@ select name from v$controlfile;
                        ## Result
 Control file multiplexing successfully implemented.
 
+                        
+                        # Redo Log File Multiplexing 
+
+## Objective
+To implement redo log multiplexing for PROD database.
+
+
+
