@@ -69,3 +69,11 @@ mkdir -p /u01/app/oracle/oradata/PROD/redomultiplex
 
 <img width="730" height="237" alt="Step 3 Add redo log members" src="https://github.com/user-attachments/assets/befd60e7-ab4b-4483-ab8b-ac549d0bc0f2" />
 
+## Step 4: Verification
+
+select group#, member from v$logfile;
+
+<img width="593" height="635" alt="Step 4 Verification" src="https://github.com/user-attachments/assets/1c424543-fbf2-4b08-9927-2f12f49c75d9" />
+
+## Result
+Redo log file multiplexing completed successfully.
