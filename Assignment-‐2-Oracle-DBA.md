@@ -45,3 +45,6 @@ startup;
 select name from v$controlfile;
 
 <img width="673" height="162" alt="step 7" src="https://github.com/user-attachments/assets/f34c4428-010f-4775-89b5-a6f61faa4470" />
+                       ## Result
+Control file multiplexing successfully implemented.
+
