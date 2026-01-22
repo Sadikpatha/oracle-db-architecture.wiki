@@ -49,10 +49,23 @@ select name from v$controlfile;
 Control file multiplexing successfully implemented.
 
                         
-                        # Redo Log File Multiplexing 
+                        ## Redo Log File Multiplexing 
 
 ## Objective
 To implement redo log multiplexing for PROD database.
 
 
+## Step 1: Check existing redo log files
+select group#, member from v$logfile;
+
+<img width="482" height="298" alt="step 1 current redo logs check" src="https://github.com/user-attachments/assets/060cb68b-1e5e-42a9-bb55-e5533aea4a7a" />
+
+## Step 2: Create new directory
+mkdir -p /u01/app/oracle/oradata/PROD/redomultiplex
+
+<img width="997" height="97" alt="Step 2 Create new directory" src="https://github.com/user-attachments/assets/92164f3e-fe51-4245-aedb-5679cf5a52b3" />
+
+## Step 3: Add redo log members
+
+<img width="730" height="237" alt="Step 3 Add redo log members" src="https://github.com/user-attachments/assets/befd60e7-ab4b-4483-ab8b-ac549d0bc0f2" />
 
