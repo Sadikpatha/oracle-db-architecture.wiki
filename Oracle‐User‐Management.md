@@ -30,3 +30,25 @@ sql> desc dba_profiles;
 
 sql>SELECT profile, resource_name, resource_type, limit FROM dba_profiles;
 <img width="1183" height="805" alt="Display all profiles and their resource limits 8" src="https://github.com/user-attachments/assets/c430c71e-ab44-4b79-8845-baad5fcad028" />
+<img width="812" height="765" alt="8" src="https://github.com/user-attachments/assets/f5f92e38-7a59-4884-b18f-84805c9aa769" />
+
+7) Created user HAMZA 
+SQL>Cerate user HAMZA identified by HAMZA;
+<img width="501" height="131" alt="Created user HAMZA 3 NEW" src="https://github.com/user-attachments/assets/0395d1ed-c43a-4e2e-af5b-77eb1eb9bd8f" />
+
+8) Verified profile 
+sql>CREATE PROFILE myprofile LIMIT
+SESSIONS_PER_USER 2
+IDLE_TIME 7
+CONNECT_TIME 10;
+<img width="391" height="150" alt="Verified profile using DBA_PROFILES 2 NEW" src="https://github.com/user-attachments/assets/91f4e939-31ff-4a8f-9f3c-b7f1dae62e33" />
+
+9) SUCCESSFUL PROFILE CREATION AND ENFORCEMENT
+SQL> SELECT resource_name, resource_type, limit FROM dba_profiles;
+<img width="453" height="576" alt="successful profile creation and enforcement 3 NEW" src="https://github.com/user-attachments/assets/29e8eeba-e543-49c3-bb70-f8cbbdea83ae" />
+
+10) password policy 
+sql>
+<img width="433" height="116" alt="Password Policy Demo 4 Account locked after 3 wrong attempts" src="https://github.com/user-attachments/assets/476d4dd9-b55d-4616-bf40-fa881e5b2f84" />
+
+11) profile MYPROFILE CREATED AND VERIFIED USING dba_profile 
