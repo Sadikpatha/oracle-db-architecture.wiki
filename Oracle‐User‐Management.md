@@ -52,3 +52,4 @@ sql>
 <img width="433" height="116" alt="Password Policy Demo 4 Account locked after 3 wrong attempts" src="https://github.com/user-attachments/assets/476d4dd9-b55d-4616-bf40-fa881e5b2f84" />
 
 11) profile MYPROFILE CREATED AND VERIFIED USING dba_profile 
+<img width="1148" height="805" alt="“Profile MYPROFILE created and verified using DBA_PROFILES  5" src="https://github.com/user-attachments/assets/bfe5cb48-ff2e-401a-a955-3f8912e49e47" />
