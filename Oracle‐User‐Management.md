@@ -30,5 +30,8 @@ IDLE_TIME 10
 FAILED_LOGIN_ATTEMPTS 3
 PASSWORD_LIFE_TIME 30;
 
-<img width="793" height="707" alt="CREATE USER umeshuser 1" src="https://github.com/user-attachments/assets/7e7b7cf0-904b-44a2-af2e-9b8954c39f04" />
+sql > ALTER USER UMESHUSER profile limited_profile;
+
+<img width="798" height="656" alt="CREATE PROFILE " src="https://github.com/user-attachments/assets/a0b3a440-07a1-4e9d-ac2b-9bdfe8ad8f78" />
+
 
