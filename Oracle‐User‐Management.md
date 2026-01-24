@@ -1,6 +1,5 @@
-# Oracle User Management
-
- #                                              User information dictionary
+# Oracle User _ Management
+                                                                                               User information dictionary
 
 <img width="882" height="572" alt="User information dictionary 1" src="https://github.com/user-attachments/assets/06a4292d-b9a0-43cd-bf57-2fcd60467452" />
 
@@ -21,4 +20,15 @@ SQL > GRENT CREATE SESSION, CREATE TABLE TO UMESUSER;
 ** check privileges
 <img width="700" height="213" alt="image" src="https://github.com/user-attachments/assets/427b4ccb-a5a9-4a40-b1ce-b516a8c0e23a" />
 
+## 4 Create profile
+
+sql > CREATE PROFILE limited_profile LIMIT
+SESSIONS_PER_USER 2
+CPU_PER_SESSION 10000
+CONNECT_TIME 30
+IDLE_TIME 10
+FAILED_LOGIN_ATTEMPTS 3
+PASSWORD_LIFE_TIME 30;
+
+<img width="793" height="707" alt="CREATE USER umeshuser 1" src="https://github.com/user-attachments/assets/7e7b7cf0-904b-44a2-af2e-9b8954c39f04" />
 
