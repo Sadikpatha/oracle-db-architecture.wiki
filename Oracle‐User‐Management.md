@@ -45,7 +45,9 @@ sql > SHOW PARAMETER resource_limit
 
 <img width="603" height="117" alt="Check resource limit parameter 2" src="https://github.com/user-attachments/assets/cc878d48-654f-48f6-a102-1164439ac036" />
 
+DISABLE resource limit 
 SQL > ALTER SYSTEM SET resource_limit=false;
 
 <img width="490" height="65" alt="Disable resource limit 3" src="https://github.com/user-attachments/assets/686ab52e-425f-4c39-9a9e-6f2fab159268" />
 
+<img width="623" height="113" alt="Enable resource limit 4" src="https://github.com/user-attachments/assets/6623271f-ab45-4e1b-b4be-ab13d72de55e" />
