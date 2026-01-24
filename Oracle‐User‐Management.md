@@ -60,3 +60,8 @@ SQL >ALTER USER UMESHUSER ACCOUNT LOCK;
 <img width="996" height="485" alt="USER LOCK   UNLOCK" src="https://github.com/user-attachments/assets/78e2098f-e97d-4276-8f0d-5e079a93f114" />
 SQL >ALTER USER UMESHUSER ACCOUNT
 
+## 6 LOGIN TEST (PROOF)
+<img width="858" height="382" alt="image" src="https://github.com/user-attachments/assets/1f65b9bf-b273-4b62-82d6-bce6d8e70b8b" />
+
+## RESULT 
+User managment implented successfully.
