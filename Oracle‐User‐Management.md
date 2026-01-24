@@ -32,6 +32,9 @@ PASSWORD_LIFE_TIME 30;
 
 sql > ALTER USER UMESHUSER profile limited_profile;
 
+Verify Profile  
+sql >SELECT username, profile FROM dba_users WHERE username='umeshuser';
+
 <img width="798" height="656" alt="CREATE PROFILE " src="https://github.com/user-attachments/assets/a0b3a440-07a1-4e9d-ac2b-9bdfe8ad8f78" />
 
 
