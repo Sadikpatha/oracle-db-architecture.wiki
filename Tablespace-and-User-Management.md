@@ -11,7 +11,24 @@ Output
 
 # 2  SQL> CREATE TABLESPACE data_ts
 DATAFILE '/u01/db1/data01.dbf' SIZE 10M;
+
 <img width="433" height="153" alt="2 " src="https://github.com/user-attachments/assets/b7f06985-e4d2-4aac-8590-84ba09d61505" />
 
+# 3 SQL> CREATE TABLESPACE TB1 (Successful)
+DATAFILE '/u01/app/oracle/tb01.dbf'
+SIZE 10M;
+
+
+
+
+
+
+
+
+
+
+
+
+Output
 
 
