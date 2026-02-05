@@ -41,14 +41,23 @@ sql SELECT tablespace_name FROM dba_tablespaces;
 <img width="547" height="300" alt="3 " src="https://github.com/user-attachments/assets/5376a8d5-7ceb-4614-ba0e-adb82b297274" />
 Output:
 
+# Step** 6: Check Tablespace Details**
+
+ sql SELECT tablespace_name, extent_management, allocation_type 
+FROM dba_tablespaces;
+
+<img width="698" height="307" alt="image" src="https://github.com/user-attachments/assets/e2fe2f8c-9c39-4ab4-a170-92c64eaa03f5" />
+Output:
 
 
+# **Step 7: Check Segment Space Management**
 
+SELECT tablespace_name, segment_space_management, block_size, status 
+FROM dba_tablespaces 
+WHERE tablespace_name='DATA_TS';
 
+<img width="592" height="156" alt="4 " src="https://github.com/user-attachments/assets/ed8d5f10-0d92-40d9-b2ee-3c3320637633" />
+Output:
 
-
-
-
-Output
-
+Check Datafile in Linux
 
