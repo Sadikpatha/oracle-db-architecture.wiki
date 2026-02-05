@@ -57,6 +57,7 @@ FROM dba_tablespaces
 WHERE tablespace_name='DATA_TS';
 
 <img width="592" height="156" alt="4 " src="https://github.com/user-attachments/assets/ed8d5f10-0d92-40d9-b2ee-3c3320637633" />
+
 Output:
 
 Check Datafile in Linux
