@@ -2,7 +2,7 @@ This document explains step-by-step manual database creation in Oracle using ini
 
 ## Database Name: SADIK
 
-Step 1: Navigate to dbs directory
+# Step 1: Navigate to dbs directory
 Command:
 cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs/
 
@@ -10,3 +10,8 @@ cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs/
 
 Description:
 This command is used to move into the dbs directory where Oracle parameter files are stored.
+
+
+# Step 2: List files
+Command:
+ll
