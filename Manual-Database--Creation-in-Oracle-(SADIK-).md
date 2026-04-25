@@ -30,16 +30,12 @@ cat init.ora
 **Description:**
 This command is used to view the contents of the initialization parameter file which contains database configuration settings.
 
+### Step :“I use ls -ltr to check latest created files at bottom
 
-###  Step 4: Create custom init file
-Command:
-vi initorclm.ora
+Command: ls -lt
 
-<img width="492" height="22" alt="image" src="https://github.com/user-attachments/assets/8b2e0cc3-f542-4bff-9cee-a102fe88e1d8" />
-
-**Description:**
-This file is created for orclm  database with customized parameters like db_name, control_files, memory, etc.
-
-
+Description:
+This command is used to list files in long format sorted by time in reverse order.
+It shows oldest files first and newest files last along with file details.
 
 
