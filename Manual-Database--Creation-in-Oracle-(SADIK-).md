@@ -24,17 +24,18 @@ This command displays all files in the dbs directory such as init.ora, spfile, e
 Command:
 cat init.ora
 
-
 <img width="837" height="422" alt="image" src="https://github.com/user-attachments/assets/e9438e32-7ed3-4e2e-af62-ed2951424836" />
 
 **Description:**
 This command is used to view the contents of the initialization parameter file which contains database configuration settings.
 
-### Step :“I use ls -ltr to check latest created files at bottom
+### Step 4:“I use ls -ltr to check latest created files at bottom
 
 Command: ls -lt
 
-Description:
+<img width="760" height="353" alt="image" src="https://github.com/user-attachments/assets/3d937139-efd6-47d5-92f0-3e683c82496d" />
+
+**Description:**
 This command is used to list files in long format sorted by time in reverse order.
 It shows oldest files first and newest files last along with file details.
 
