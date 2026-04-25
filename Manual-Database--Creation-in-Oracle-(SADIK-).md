@@ -8,7 +8,7 @@ cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs/
 
 <img width="757" height="32" alt="image" src="https://github.com/user-attachments/assets/0836be5f-a60e-49e3-a2ff-3593a61f1e35" />
 
-Description:
+**Description**:
 This command is used to move into the dbs directory where Oracle parameter files are stored.
 
 
@@ -17,5 +17,5 @@ Command:
 ll
 <img width="821" height="347" alt="image" src="https://github.com/user-attachments/assets/641782dd-d0b0-48e2-8200-4416170b18ae" />
 
-Description:
+**Description:**
 This command displays all files in the dbs directory such as init.ora, spfile, etc.
