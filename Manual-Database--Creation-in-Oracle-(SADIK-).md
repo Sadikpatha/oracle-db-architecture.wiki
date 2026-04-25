@@ -15,3 +15,7 @@ This command is used to move into the dbs directory where Oracle parameter files
  ### Step 2: List files
 Command:
 ll
+<img width="821" height="347" alt="image" src="https://github.com/user-attachments/assets/641782dd-d0b0-48e2-8200-4416170b18ae" />
+
+Description:
+This command displays all files in the dbs directory such as init.ora, spfile, etc.
