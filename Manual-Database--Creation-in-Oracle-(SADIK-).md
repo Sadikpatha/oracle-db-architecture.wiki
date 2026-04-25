@@ -31,10 +31,14 @@ cat init.ora
 This command is used to view the contents of the initialization parameter file which contains database configuration settings.
 
 
+### Step 4: Create custom init file
+Command:
+vi initorclm.ora
 
+<img width="492" height="22" alt="image" src="https://github.com/user-attachments/assets/8b2e0cc3-f542-4bff-9cee-a102fe88e1d8" />
 
-
-
+****Description:
+This file is created for orclm  database with customized parameters like db_name, control_files, memory, etc.
 
 
 
