@@ -43,15 +43,15 @@ It shows oldest files first and newest files last along with file details.
 
 Command: vi initorclm.ora
 
+<img width="1287" height="358" alt="image" src="https://github.com/user-attachments/assets/88867188-d67a-4e29-a859-75923ad26f40" />
 
-
-Description:
+**Description:**
 This command is used to open the Oracle initialization parameter file (PFILE) 
 in vi editor. It allows us to view and modify database configuration settings 
 such as memory, control files, and database name.
 
 
-Step: 6 View Parameter File Content
+### Step: 6 View Parameter File Content
 
 Command:
 cat initorclm.ora
