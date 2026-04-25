@@ -93,3 +93,17 @@ mkdir -p /u01/app/oracle/fast_recovery_area/ORCLMS
 
 **Description:**
 This directory is used for storing backup files, archived logs, and recovery-related files.
+
+Step: List Files in dbs Directory
+
+Command:
+ls -ltr
+
+<img width="817" height="402" alt="image" src="https://github.com/user-attachments/assets/c8967e7d-9be6-4a7f-93ea-deaf7f0172ab" />
+
+**Description:**
+This command lists all files in the current directory in detailed format.
+It shows file permissions, owner, size, and timestamp. 
+Files are sorted by time, with the newest files displayed at the bottom.
+
+
