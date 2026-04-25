@@ -39,4 +39,26 @@ Command: ls -lt
 This command is used to list files in long format sorted by time in reverse order.
 It shows oldest files first and newest files last along with file details.
 
+### Step 5:Edit Oracle Parameter File
+
+Command: vi initorclm.ora
+
+
+
+Description:
+This command is used to open the Oracle initialization parameter file (PFILE) 
+in vi editor. It allows us to view and modify database configuration settings 
+such as memory, control files, and database name.
+
+
+Step: 6 View Parameter File Content
+
+Command:
+cat initorclm.ora
+
+<img width="1125" height="345" alt="image" src="https://github.com/user-attachments/assets/bcaa58e7-1454-4b85-80ee-72303c8cd7c7" />
+
+Description:
+This command is used to display the contents of the Oracle initialization 
+parameter file (PFILE). It helps to verify database configuration settings.
 
