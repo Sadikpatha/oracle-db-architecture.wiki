@@ -114,6 +114,9 @@ cp orapwprod orapworclm
 
 <img width="561" height="27" alt="image" src="https://github.com/user-attachments/assets/7e1b0ca4-e6e6-4907-b217-2c41eebe1fb2" />
 
+<img width="812" height="390" alt="6" src="https://github.com/user-attachments/assets/78a12ad2-0f14-4a51-840a-499645ed1034" />
+
+
 **Description:**
 This command copies the password file from an existing database (prod) 
 to a new database (orclm). The password file is used for authentication 
