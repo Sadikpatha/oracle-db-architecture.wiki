@@ -94,7 +94,7 @@ mkdir -p /u01/app/oracle/fast_recovery_area/ORCLMS
 **Description:**
 This directory is used for storing backup files, archived logs, and recovery-related files.
 
-Step: List Files in dbs Directory
+###Step: List Files in dbs Directory
 
 Command:
 ls -ltr
@@ -107,3 +107,14 @@ It shows file permissions, owner, size, and timestamp.
 Files are sorted by time, with the newest files displayed at the bottom.
 
 
+###Step: Copy Password File for New Database
+
+Command:
+cp orapwprod orapworclm
+
+<img width="561" height="27" alt="image" src="https://github.com/user-attachments/assets/7e1b0ca4-e6e6-4907-b217-2c41eebe1fb2" />
+
+**Description:**
+This command copies the password file from an existing database (prod) 
+to a new database (orclm). The password file is used for authentication 
+of privileged users like SYS.
