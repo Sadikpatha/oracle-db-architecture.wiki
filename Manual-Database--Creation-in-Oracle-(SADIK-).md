@@ -12,6 +12,6 @@ Description:
 This command is used to move into the dbs directory where Oracle parameter files are stored.
 
 
-### # Step 2: List files
+ ### Step 2: List files
 Command:
 ll
