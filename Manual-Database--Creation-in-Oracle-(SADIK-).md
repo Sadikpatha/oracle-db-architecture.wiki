@@ -121,3 +121,16 @@ cp orapwprod orapworclm
 This command copies the password file from an existing database (prod) 
 to a new database (orclm). The password file is used for authentication 
 of privileged users like SYS.
+
+### Step:7 Check Oracle Database Entries
+
+Command:
+cat /etc/oratab
+
+<img width="786" height="571" alt="image" src="https://github.com/user-attachments/assets/0c1df4ce-7588-498b-99ed-32dd1a6a139d" />
+
+
+**Description:**
+This command is used to view the Oracle database configuration file.
+It shows database SID, Oracle Home path, and whether the database 
+will start automatically during system boot (Y/N).
