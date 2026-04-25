@@ -19,3 +19,23 @@ ll
 
 **Description:**
 This command displays all files in the dbs directory such as init.ora, spfile, etc.
+
+### Step 3: View init file
+Command:
+cat init.ora
+
+
+<img width="837" height="422" alt="image" src="https://github.com/user-attachments/assets/e9438e32-7ed3-4e2e-af62-ed2951424836" />
+
+**Description:**
+This command is used to view the contents of the initialization parameter file which contains database configuration settings.
+
+
+
+
+
+
+
+
+
+
