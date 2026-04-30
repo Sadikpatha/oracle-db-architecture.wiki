@@ -135,7 +135,7 @@ This command is used to view the Oracle database configuration file.
 It shows database SID, Oracle Home path, and whether the database 
 will start automatically during system boot (Y/N).
 
-Step 8: Check and Modify Oracle Database Entries
+### Step 8: Check and Modify Oracle Database Entries
 
 Command:
 cat /etc/oratab
@@ -171,6 +171,7 @@ Open file:
 vi /etc/oratab
 
 <img width="555" height="77" alt="8" src="https://github.com/user-attachments/assets/6820d75e-197d-4aa2-a0ee-6e9a1d9b981f" />
+
 To copy an existing entry:
 1. Place cursor on line
 2. Press 'yy' to copy
@@ -185,4 +186,30 @@ pratik:/u01/app/oracle/product/19.0.0/dbhome_1:N
 Save and exit:
 :wq
 
+###Step 10: Start Oracle Instance (NOMOUNT)
+
+Command:
+sqlplus / as sysdba
+
+startup nomount
+
+<img width="772" height="482" alt="9" src="https://github.com/user-attachments/assets/6829aa91-b101-409c-a6ac-471c2d52d187" />
+
+**Description:**
+- Connects as SYSDBA user
+- Starts Oracle instance without mounting the database
+
+Output Explanation:
+- Connected to an idle instance → Instance not started yet
+- ORACLE instance started → Instance is now running
+- SGA details:
+  - Total System Global Area → Total memory allocated
+  - Fixed Size → Static memory
+  - Variable Size → Shared pool
+  - Database Buffers → Data cache
+  - Redo Buffers → Redo log memory
+
+Use Case:
+- Database creation
+- Control file creation
 
