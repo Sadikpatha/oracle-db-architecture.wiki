@@ -149,14 +149,14 @@ Example Entry:
 prod:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 To add a new database entry:
-1. Take backup:
-   cp /etc/oratab /etc/oratab.bak
+1. Take a backup:
+   cp /etc/oratab /etc/oratab
 
 2. Open file:
    vi /etc/oratab
 
 3. Add new entry:
-   pratik:/u01/app/oracle/product/19.0.0/dbhome_1:N
+   pathan:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 4. Save and exit:
    :wq
@@ -169,4 +169,20 @@ To add a new database entry:
 
 Open file:
 vi /etc/oratab
+
+<img width="555" height="77" alt="8" src="https://github.com/user-attachments/assets/6820d75e-197d-4aa2-a0ee-6e9a1d9b981f" />
+To copy an existing entry:
+1. Place cursor on line
+2. Press 'yy' to copy
+3. Press 'p' to paste
+
+Example:
+prod:/u01/app/oracle/product/19.0.0/dbhome_1:N
+
+Modify copied line:
+pratik:/u01/app/oracle/product/19.0.0/dbhome_1:N
+
+Save and exit:
+:wq
+
 
