@@ -135,13 +135,38 @@ This command is used to view the Oracle database configuration file.
 It shows database SID, Oracle Home path, and whether the database 
 will start automatically during system boot (Y/N).
 
-Step 7: Check and Modify Oracle Database Entries
+Step 8: Check and Modify Oracle Database Entries
 
 Command:
 cat /etc/oratab
 
 <img width="555" height="77" alt="8" src="https://github.com/user-attachments/assets/20777ed3-08cb-43c3-ad27-a5ed227a2b2b" />
 
-
 **Description:**
 This file contains Oracle database configuration details such as SID, ORACLE_HOME path, and auto-start settings.
+
+Example Entry:
+prod:/u01/app/oracle/product/19.0.0/dbhome_1:N
+
+To add a new database entry:
+1. Take backup:
+   cp /etc/oratab /etc/oratab.bak
+
+2. Open file:
+   vi /etc/oratab
+
+3. Add new entry:
+   pratik:/u01/app/oracle/product/19.0.0/dbhome_1:N
+
+4. Save and exit:
+   :wq
+
+5. Verify:
+   cat /etc/oratab
+
+
+### Step 9: Modify /etc/oratab file
+
+Open file:
+vi /etc/oratab
+
