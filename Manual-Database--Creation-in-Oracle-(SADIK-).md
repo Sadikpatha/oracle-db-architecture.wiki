@@ -196,7 +196,7 @@ oraclm:/u01/app/oracle/product/19.0.0/dbhome_1:N
 Save and exit:
 :wq
 
-###Step 10: Start Oracle Instance (NOMOUNT)
+### Step 10: Start Oracle Instance (NOMOUNT)
 
 Command:
 sqlplus / as sysdba
@@ -222,4 +222,15 @@ Output Explanation:
 Use Case:
 - Database creation
 - Control file creation
+
+ ### Step 11
+Explanation:
+This command is used to check whether the Oracle database is running or not.
+
+ps -ef → Displays all active processes in the system
+grep pmon → Filters only Oracle PMON process
+
+Output Example:
+
+<img width="862" height="101" alt="10" src="https://github.com/user-attachments/assets/135a1c97-0de9-421c-901a-8ad76a337994" />
 
