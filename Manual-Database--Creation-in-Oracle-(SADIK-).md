@@ -234,3 +234,7 @@ Output Example:
 
 <img width="862" height="101" alt="10" src="https://github.com/user-attachments/assets/135a1c97-0de9-421c-901a-8ad76a337994" />
 
+
+Step 12: List Files in Directory
+
+Command: ll
