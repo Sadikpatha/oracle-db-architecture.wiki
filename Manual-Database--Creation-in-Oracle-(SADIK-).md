@@ -238,3 +238,20 @@ Output Example:
 Step 12: List Files in Directory
 
 Command: ll
+
+<img width="813" height="627" alt="image" src="https://github.com/user-attachments/assets/4212e620-153a-4893-af9f-9c4573cf1c6b" />
+
+Explanation:
+
+ll is a shortcut for ls -l
+It shows detailed information about files and directories:
+
+Includes:
+
+File permissions (read, write, execute)
+Owner name
+File size
+Date and time
+File/Folder name
+
+👉 Useful for checking database files like .ora, control files, etc.
