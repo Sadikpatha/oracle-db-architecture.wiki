@@ -29,6 +29,15 @@ cat init.ora
 **Description:**
 This command is used to view the contents of the initialization parameter file which contains database configuration settings.
 
+<img width="1006" height="287" alt="12" src="https://github.com/user-attachments/assets/cd62a42c-ad85-473f-99f7-6c3bb399e81f" />
+
+
+We opened the `init.ora` file using the **cat** command and copied its contents. Then, we opened the `initoraclm.ora` file using the **vi editor** and pasted the copied content into it. After that, we modified the parameters according to our database configuration.
+
+
+
+
+
 ### Step 4:“I use ls -ltr to check latest created files at bottom
 
 Command: ls -lt
