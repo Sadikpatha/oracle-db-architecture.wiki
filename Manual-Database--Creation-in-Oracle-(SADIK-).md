@@ -165,7 +165,7 @@ To add a new database entry:
    vi /etc/oratab
 
 3. Add new entry:
-   pathan:/u01/app/oracle/product/19.0.0/dbhome_1:N
+   oraclm:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 4. Save and exit:
    :wq
@@ -190,7 +190,7 @@ Example:
 prod:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 Modify copied line:
-pratik:/u01/app/oracle/product/19.0.0/dbhome_1:N
+oraclm:/u01/app/oracle/product/19.0.0/dbhome_1:N
 
 Save and exit:
 :wq
@@ -206,7 +206,7 @@ startup nomount
 
 **Description:**
 - Connects as SYSDBA user
-- Starts Oracle instance without mounting the database
+- Starts the Oracle instance without mounting the database
 
 Output Explanation:
 - Connected to an idle instance → Instance not started yet
