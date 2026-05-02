@@ -96,9 +96,10 @@ This directory is used to store database datafiles such as system, sysaux, undo,
 ### Step: Create Fast Recovery Area
 
 Command:
-mkdir -p /u01/app/oracle/fast_recovery_area/ORCLMS
+mkdir -p /u01/app/oracle/fast_recovery_area/ORCLM
 
-<img width="825" height="28" alt="image" src="https://github.com/user-attachments/assets/75e72764-b8eb-4c5b-aa25-dc8ef7d8ee2b" />
+<img width="1013" height="37" alt="image" src="https://github.com/user-attachments/assets/51ec4aa9-150f-4a88-b100-5b389bec49dc" />
+
 
 **Description:**
 This directory is used for storing backup files, archived logs, and recovery-related files.
