@@ -255,3 +255,13 @@ Date and time
 File/Folder name
 
 👉 Useful for checking database files like .ora, control files, etc.
+
+  ###  step 13
+<img width="512" height="26" alt="image" src="https://github.com/user-attachments/assets/f5cd195a-8f28-4249-939b-d63dcb30a930" />
+
+Explanation:
+
+This command is used to open or create a SQL script file using the VI editor in Linux.
+
+vi → A text editor used in Linux to create and edit files
+createorclm.sql → This is a SQL script file name (used to create Oracle database)
