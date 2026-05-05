@@ -2,7 +2,7 @@
 
 This project explains different types of locks in Oracle Database:
 
-1.** Shared Lock** – Used for read operations
+1.**Shared Lock** – Used for read operations
 
 2.**Table Level Lock** – Locks entire table
 
