@@ -104,7 +104,7 @@ mkdir -p /u01/app/oracle/fast_recovery_area/ORCLM
 **Description:**
 This directory is used for storing backup files, archived logs, and recovery-related files.
 
-###Step: List Files in dbs Directory
+### Step: List Files in dbs Directory
 
 Command:
 ls -ltr
