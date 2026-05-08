@@ -93,7 +93,7 @@ mkdir -p /u01/app/oracle/oradata/ORCLM
 **Description:**
 This directory is used to store database datafiles such as system, sysaux, undo, and user tablespaces.
 
-### Step: Create Fast Recovery Area
+ ### Step: Create Fast Recovery Area
 
 Command:
 mkdir -p /u01/app/oracle/fast_recovery_area/ORCLM
