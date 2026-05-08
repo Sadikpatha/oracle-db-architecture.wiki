@@ -117,7 +117,7 @@ It shows file permissions, owner, size, and timestamp.
 Files are sorted by time, with the newest files displayed at the bottom.
 
 
-###Step: Copy Password File for New Database
+### Step: Copy Password File for New Database
 
 Command:
 cp orapwprod orapworclm
