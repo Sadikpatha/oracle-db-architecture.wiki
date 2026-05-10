@@ -257,7 +257,7 @@ File/Folder name
 
 👉 Useful for checking database files like .ora, control files, etc.
 
-  ### step: 13
+  ###step: 13
 
 <img width="512" height="26" alt="image" src="https://github.com/user-attachments/assets/f5cd195a-8f28-4249-939b-d63dcb30a930" />
 
@@ -267,11 +267,24 @@ This command is used to open or create a SQL script file using the VI editor in 
 
 <img width="887" height="575" alt="13" src="https://github.com/user-attachments/assets/4e31ca35-1c9d-4894-9a8e-8aed4de0e415" />
 
-Save file:
+ ** Save file:
 
-:wq!
+ **:wq!
 
 vi → A text editor used in Linux to create and edit files
 createorclm.sql → This is a SQL script file name (used to create Oracle database)
 
+###Step 14: Change Permissions
 
+👉 File executable
+<~> Bash
+
+chmod 775 createdbsadik.sql
+
+<img width="816" height="543" alt="14" src="https://github.com/user-attachments/assets/ee892e1c-f531-4a6f-9afb-37d44f764d95" />
+
+
+###Step 12: Run the Script
+
+
+SQL : @createdbnikita.sql
