@@ -286,5 +286,21 @@ chmod 775 createdbsadik.sql
 
 ###Step 12: Run the Script
 
+<img width="732" height="47" alt="15" src="https://github.com/user-attachments/assets/bde8c8e4-2fab-413d-bb32-e8e9742c5f12" />
 
-SQL : @createdbnikita.sql
+<img width="738" height="80" alt="16" src="https://github.com/user-attachments/assets/381b5eb7-0b3e-422c-ad6d-6904926b26e8" />
+
+Database created.
+
+###Step 13: Open Database
+
+alter database mount;
+alter database open;
+
+###Step 14: Run Dictionary Scripts
+
+Data dictionary load:
+
+<img width="386" height="63" alt="17" src="https://github.com/user-attachments/assets/c0c7b232-1054-4a74-9787-8f35cc920e9b" />
+
+
