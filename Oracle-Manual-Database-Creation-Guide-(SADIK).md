@@ -4,7 +4,10 @@ This document provides a step-by-step guide for manually creating an Oracle data
 
 ###  Step 1: Navigate to dbs directory
 Command:
+
+```bash
 cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs/
+```
 
 <img width="757" height="32" alt="image" src="https://github.com/user-attachments/assets/0836be5f-a60e-49e3-a2ff-3593a61f1e35" />
 
