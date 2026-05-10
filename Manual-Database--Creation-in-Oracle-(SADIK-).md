@@ -303,4 +303,10 @@ Data dictionary load:
 
 <img width="386" height="63" alt="17" src="https://github.com/user-attachments/assets/c0c7b232-1054-4a74-9787-8f35cc920e9b" />
 
+PL/SQL packages:
+
+@?/rdbms/admin/catproc.sql
+
+<img width="457" height="38" alt="image" src="https://github.com/user-attachments/assets/b1d2cd46-f615-4c1e-8479-03d13ac1f4fb" />
+
 
