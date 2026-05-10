@@ -309,4 +309,8 @@ PL/SQL packages:
 
 <img width="457" height="38" alt="image" src="https://github.com/user-attachments/assets/b1d2cd46-f615-4c1e-8479-03d13ac1f4fb" />
 
+Check the status of new databases
 
+<img width="657" height="586" alt="21" src="https://github.com/user-attachments/assets/e878015a-e5f0-4193-a86b-c3ac9c115431" />
+
+                                                                    ###END###
