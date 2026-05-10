@@ -257,6 +257,7 @@ File/Folder name
 👉 Useful for checking database files like .ora, control files, etc.
 
   ###step 13
+
 <img width="512" height="26" alt="image" src="https://github.com/user-attachments/assets/f5cd195a-8f28-4249-939b-d63dcb30a930" />
 
 Explanation:
