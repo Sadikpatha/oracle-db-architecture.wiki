@@ -1,4 +1,4 @@
-This document explains step-by-step manual database creation in Oracle using init.ora file.
+This document provides a step-by-step guide for manually creating an Oracle database using SQL scripts in a Linux environment. It includes commands, scripts, and outputs for better understanding.
 
 ## Database Name: SADIK
 
