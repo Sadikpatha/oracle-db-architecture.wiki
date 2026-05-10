@@ -265,5 +265,13 @@ Explanation:
 
 This command is used to open or create a SQL script file using the VI editor in Linux.
 
+<img width="887" height="575" alt="13" src="https://github.com/user-attachments/assets/4e31ca35-1c9d-4894-9a8e-8aed4de0e415" />
+
+Save file:
+
+:wq!
+
 vi → A text editor used in Linux to create and edit files
 createorclm.sql → This is a SQL script file name (used to create Oracle database)
+
+
