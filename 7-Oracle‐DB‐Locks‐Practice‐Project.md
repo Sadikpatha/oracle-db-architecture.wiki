@@ -1,5 +1,12 @@
 ### Oracle Database Locks
 
+                           ## 📌 What is a Lock?
+
+A lock is a mechanism used in a database to protect data when multiple users try to access or modify the same data at the same time.
+
+It ensures data consistency and prevents conflicts between concurrent transactions. 
+
+
 This project explains different types of locks in Oracle Database:
 
 1.**Shared Lock** – Used for read operations
