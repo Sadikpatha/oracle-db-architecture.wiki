@@ -78,3 +78,11 @@ Characteristics:
 Backup at 7 AM = 20 rows
 Insert 10 more rows afterwards
 After restore → only 20 rows, remaining 10 rows permanently lost
+
+**5 Why Manual Hot/Cold Backup is NOT Used Today**
+
+Because Oracle provides professional backups using:
+
+✔️ RMAN (Recovery Manager)
+
+✔️ EXPDP / IMPDP (Logical)
