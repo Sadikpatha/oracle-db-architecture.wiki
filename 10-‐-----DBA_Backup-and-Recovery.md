@@ -28,3 +28,31 @@ Not suitable for disaster recovery
 
 * RMAN (recommended)
 * Manual OS copy (old method)
+
+**3. HOT Backup (Online Backup)**
+
+also known as Inconsistent Backup.
+
+Database is UP and RUNNING.
+
+* Requirements:
+
+ SQL>  **ARCHIVELOG mode must be enabled.**
+
+Characteristics:
+          * Backup taken while DB is active
+          * Changes are recorded in archive logs 
+* Can perform:
+          * Restore
+          * Recover
+          * Gives full recovery capability
+
+Example:
+
+
+Backup taken at 7 AM → 20 rows
+Between 7–8 AM → 10 new rows
+During restore:
+Restore backup = 20 rows
+Apply archivelogs = adds 10 rows
+Final result = 30 rows
