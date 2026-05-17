@@ -108,3 +108,13 @@ Description: This query retrieves the file paths of control files in an Oracle d
 This query shows the physical location of control files in the database.
 👉 Why it is used:
 To check where control files are stored, which are required to start and manage the database. 
+
+**SQL>SHOW parameter spfile;**
+
+<img width="872" height="142" alt="Screenshot 2026-05-17 150728" src="https://github.com/user-attachments/assets/75311dd8-ea9e-48b2-aa5a-9477061d968d" />
+
+This command checks whether the database is using an SPFILE and shows its location.
+
+👉 **Why it is used:**
+
+To know from which file (SPFILE or PFILE) the database is started and where it is stored
