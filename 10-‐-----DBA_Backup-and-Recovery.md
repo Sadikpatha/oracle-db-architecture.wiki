@@ -83,6 +83,12 @@ After restore → only 20 rows, remaining 10 rows permanently lost
 
 Because Oracle provides professional backups using:
 
-✔️ RMAN (Recovery Manager)
+✔️ **RMAN (Recovery Manager)**
 
-✔️ EXPDP / IMPDP (Logical)
+**✔️ EXPDP / IMPDP (Logical)**
+
+Hot/cold backups are old, slow, and error-prone.
+
+**6. Steps for Manual Cold Backup**
+
+Check current datafile, controlfile, spfile locations
