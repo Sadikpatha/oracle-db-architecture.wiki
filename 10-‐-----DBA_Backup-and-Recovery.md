@@ -66,3 +66,15 @@ Database must be DOWN.
 
 **NOARCHIVELOG mode recommended.**
 
+Characteristics:
+
+* DB is cleanly shutdown
+* Copy all physical files manually
+* Called **consistent backup**
+* Recovery is NOT possible, **only restore**
+
+**Example:**
+
+Backup at 7 AM = 20 rows
+Insert 10 more rows afterwards
+After restore → only 20 rows, remaining 10 rows permanently lost
