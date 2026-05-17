@@ -103,3 +103,8 @@ SQL> ** select name FROM V$controlfiles; **
 
 <img width="592" height="163" alt="Screenshot 2026-05-17 150640" src="https://github.com/user-attachments/assets/fddd8d13-8a2a-446f-a761-49ae198bd39a" />
 
+Description: This query retrieves the file paths of control files in an Oracle database. Control files store essential metadata required for database startup and recovery.
+
+This query shows the physical location of control files in the database.
+👉 Why it is used:
+To check where control files are stored, which are required to start and manage the database. 
