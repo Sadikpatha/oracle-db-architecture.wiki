@@ -56,10 +56,13 @@ Example:
 * Apply archivelogs = adds 10 rows
 * Final result = 30 rows
 
-# 4. COLD Backup (Offline Backup)
+###  4. COLD Backup (Offline Backup)
 
 also known as **Consistent backup.**
 
 Database must be DOWN.
 
 * Requirements:
+
+**NOARCHIVELOG mode recommended.**
+
