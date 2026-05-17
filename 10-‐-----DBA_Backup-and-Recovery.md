@@ -99,7 +99,7 @@ SQL> ** select name FROM V$datafiles; **
 
 **Explanation**: This query displays the physical file locations of all datafiles in the Oracle database. Datafiles store actual user data and are essential components of the database.
 
-SQL> ** select name FROM V$controlfiles; **
+SQL> **** select name FROM V$controlfiles; ****
 
 <img width="592" height="163" alt="Screenshot 2026-05-17 150640" src="https://github.com/user-attachments/assets/fddd8d13-8a2a-446f-a761-49ae198bd39a" />
 
