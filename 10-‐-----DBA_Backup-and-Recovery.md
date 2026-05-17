@@ -126,3 +126,5 @@ To know from which file (SPFILE or PFILE) the database is started and where it i
 👉 The database to which RMAN connects to perform backup and recovery operations is called the target database in Oracle Database
 
 <img width="864" height="303" alt="Screenshot 2026-05-17 194233" src="https://github.com/user-attachments/assets/adfc576c-2b12-4eb8-87d4-7c5d20ca2fd8" />
+
+This command connects RMAN to the current database.
