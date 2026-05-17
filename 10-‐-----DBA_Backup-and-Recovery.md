@@ -17,12 +17,14 @@ Not suitable for disaster recovery
 
 **B. Physical Backup**
 
-Backup of physical Oracle files:
-Datafiles
-Control files
-Redo logs
-Spfile
-Archivelogs
-Performed using:
-RMAN (recommended)
-Manual OS copy (old method)
+* Backup of physical Oracle files:
+* Datafiles
+* Control files
+* Redo logs
+* Spfile
+* Archivelogs
+
+* Performed using:
+
+* RMAN (recommended)
+* Manual OS copy (old method)
