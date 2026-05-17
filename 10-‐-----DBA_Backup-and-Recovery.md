@@ -7,4 +7,22 @@ For a DBA, **backup** is the** most important responsibility**.
 
 Oracle supports two major backup types:
 
-** B. Types of Backups**
+ **2. Types of Backups**
+**A. Logical Backup**
+
+Backup of database objects (tables, users, schemas)
+Performed using EXPDP/IMPDP
+Good for data movement and migration
+Not suitable for disaster recovery
+
+**B. Physical Backup**
+
+Backup of physical Oracle files:
+Datafiles
+Control files
+Redo logs
+Spfile
+Archivelogs
+Performed using:
+RMAN (recommended)
+Manual OS copy (old method)
