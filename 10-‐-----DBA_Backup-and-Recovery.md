@@ -47,12 +47,19 @@ Characteristics:
           * Recover
           * Gives full recovery capability
 
-Example:
+Example: 
 
+* Backup taken at 7 AM → 20 rows
+* Between 7–8 AM → 10 new rows
+* During restore:
+* Restore backup = 20 rows
+* Apply archivelogs = adds 10 rows
+* Final result = 30 rows
 
-Backup taken at 7 AM → 20 rows
-Between 7–8 AM → 10 new rows
-During restore:
-Restore backup = 20 rows
-Apply archivelogs = adds 10 rows
-Final result = 30 rows
+# 4. COLD Backup (Offline Backup)
+
+also known as **Consistent backup.**
+
+Database must be DOWN.
+
+* Requirements:
