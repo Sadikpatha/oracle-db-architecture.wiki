@@ -176,3 +176,55 @@ yes
 
 * Useful when only one tablespace needs backup
 
+
+This command takes a backup of a specific datafile.
+
+**RMAN> backup datafile '/u01/app/oracle/oradata/PROD/users01.dbf**
+
+<img width="1697" height="423" alt="backup datafile u01 app oraclepng" src="https://github.com/user-attachments/assets/41506c40-9dec-4160-8b34-c4dac5a82fcc" />
+
+**Work**
+
+* Backup only one datafile
+
+* Useful for partial backup
+
+* Faster than tablespace or full backup
+
+**Why it is used:**
+
+To protect and recover that particular datafile in case of failure or data loss
+
+ RMAN BACKUP DATAFILE (by 7 ID)
+
+🔹 What is this?
+
+👉 BACKUP DATAFILE 7; command is used to take a backup of a specific datafile using its file number (ID) in Oracle Database
+
+🔹 Command
+
+<img width="1707" height="426" alt="backup datafile " src="https://github.com/user-attachments/assets/2a7963df-6f6b-4c3f-9312-43ab31feba0f" />
+
+**Work**
+
+* Backup datafile using file number (7)
+
+* Same as path-based backup, but easier
+
+* Useful when file path is not known
+
+
+**RMAN BACKUP SPFILE**
+
+🔹 **What is this?**
+
+👉 BACKUP SPFILE; command is used to take a backup of the server parameter file (SPFILE) in Oracle Database
+
+**Work**
+
+* Backup of SPFILE (database configuration file)
+
+* Contains all database parameters
+
+* Required during database recovery
+
