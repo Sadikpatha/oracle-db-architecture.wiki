@@ -288,3 +288,39 @@ Work
 * Useful for targeted recovery
 
 * Saves time (no need to backup all logs)
+
+**RMAN INCREMENTAL LEVEL 0 BACKUP**
+
+🔹 What is this?
+
+👉 BACKUP INCREMENTAL LEVEL 0 DATABASE; command is used to take a base full backup in Oracle Database
+
+🔹 Command
+
+<img width="987" height="470" alt="backup incremental level 0 database; " src="https://github.com/user-attachments/assets/009bcee8-aac3-4d7f-95a9-9d33d25318a8" />
+
+**Work**
+
+* Takes full database backup (base backup)
+
+* Used as base for Level 1 incremental backups
+
+* First step in incremental backup strategy
+
+**RMAN CUMULATIVE INCREMENTAL LEVEL 1 BACKUP**
+
+🔹** What is this?**
+
+👉 BACKUP CUMULATIVE INCREMENTAL LEVEL 1 DATABASE; command is used to take a Level 1 cumulative backup in Oracle Database
+
+🔹 Command
+
+<img width="883" height="512" alt="backup cumulative incremental level 1 database; " src="https://github.com/user-attachments/assets/86c8239f-44f1-449c-9a3e-80766002ecaf" />
+
+**Work**
+
+* Backs up changes since last Level 0 backup
+
+* Does NOT depend on previous Level 1
+
+* Easier and faster recovery
