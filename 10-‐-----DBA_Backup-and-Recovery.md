@@ -139,6 +139,10 @@ This command connects RMAN to the current database.
 
 <img width="632" height="138" alt="n o backup png" src="https://github.com/user-attachments/assets/23c5dcd7-74c2-4c0a-9020-aa1e6ba9b90e" />
 
+<img width="790" height="31" alt="yes  karna padega" src="https://github.com/user-attachments/assets/fe276494-ca16-468b-8860-4210f677e381" />
+
+yes
+
 **What is BACKUP DATABASE?**
 
 👉 BACKUP DATABASE command is used to take a full backup of the entire database in Oracle Database
@@ -164,10 +168,11 @@ This command connects RMAN to the current database.
 
 <img width="1703" height="423" alt="tablespace " src="https://github.com/user-attachments/assets/3a618cfe-828c-4fe7-86a8-1a55252575cf" />
 
-Work
+**Work**
 
 * Backup only USERS tablespace
 
 * Faster than full database backup
 
 * Useful when only one tablespace needs backup
+
