@@ -228,3 +228,63 @@ To protect and recover that particular datafile in case of failure or data loss
 
 * Required during database recovery
 
+**RMAN BACKUP CURRENT CONTROLFILE**
+
+🔹** What is this?**
+
+👉 BACKUP CURRENT CONTROLFILE; command is used to take a backup of the current control file in Oracle Database
+
+🔹 Command
+
+<img width="1696" height="430" alt="backup current controlfile; " src="https://github.com/user-attachments/assets/5151da98-102d-4238-812c-9d377b1b1785" />
+
+Work
+
+* Backup of control file (metadata of database)
+
+* Contains info about:
+
+* Datafiles
+
+* Redo logs
+
+* Database structure
+
+* Required for restore and recovery
+
+
+**RMAN BACKUP DATABASE PLUS ARCHIVELOG**
+
+🔹 **What is this?**
+
+👉 BACKUP DATABASE PLUS ARCHIVELOG; command is used to take a full database backup along with all archive logs in Oracle Database
+
+🔹 Command
+
+<img width="718" height="305" alt="backup database plus archivelog; " src="https://github.com/user-attachments/assets/e730cda8-aa83-4a51-8868-45ca613b630c" />
+
+**Work**
+
+* Backup of all datafiles (full database)
+
+* Backup of all archivelogs
+
+* Ensures complete recover
+
+**RMAN BACKUP ARCHIVELOG SEQUENCE**
+
+🔹 **What is this?**
+
+👉 BACKUP ARCHIVELOG SEQUENCE 10; command is used to take a backup of a specific archive log by sequence number (10) in Oracle Database
+
+🔹 Command
+
+<img width="1693" height="382" alt="backup archivelog sequence 10; " src="https://github.com/user-attachments/assets/828b702b-4bbb-4989-afec-734c80c977ac" />
+
+**Work**
+
+* Backup only archive log sequence 10
+
+* Useful for targeted recovery
+
+* Saves time (no need to backup all logs)
