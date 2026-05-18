@@ -138,3 +138,11 @@ This command connects RMAN to the current database.
 **RMAN> delete backup;**
 
 <img width="632" height="138" alt="n o backup png" src="https://github.com/user-attachments/assets/23c5dcd7-74c2-4c0a-9020-aa1e6ba9b90e" />
+
+**What is BACKUP DATABASE?**
+
+👉 BACKUP DATABASE command is used to take a full backup of the entire database in Oracle Database
+
+🔹 **Command** rman>cBACKUP DATABASE
+
+<img width="887" height="299" alt="Screenshot 2026-05-17 200313" src="https://github.com/user-attachments/assets/2ab8b03d-ed04-4241-962e-ae80039f1f31" />
