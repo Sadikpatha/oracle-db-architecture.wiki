@@ -146,3 +146,28 @@ This command connects RMAN to the current database.
 🔹 **Command** rman>cBACKUP DATABASE
 
 <img width="887" height="299" alt="Screenshot 2026-05-17 200313" src="https://github.com/user-attachments/assets/2ab8b03d-ed04-4241-962e-ae80039f1f31" />
+
+**Work**
+* Backs up all datafiles
+
+* Includes required files for recovery
+
+* Used for restore and recovery
+
+**RMAN> BACKUP TABLESPACE USERS**
+
+🔹** What is this?**
+
+👉 BACKUP TABLESPACE users; command is used to take a backup of a specific tablespace (USERS) in Oracle Database
+
+🔹 Command 
+
+<img width="1703" height="423" alt="tablespace " src="https://github.com/user-attachments/assets/3a618cfe-828c-4fe7-86a8-1a55252575cf" />
+
+Work
+
+* Backup only USERS tablespace
+
+* Faster than full database backup
+
+* Useful when only one tablespace needs backup
