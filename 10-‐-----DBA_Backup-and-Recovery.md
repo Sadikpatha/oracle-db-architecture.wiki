@@ -128,3 +128,13 @@ To know from which file (SPFILE or PFILE) the database is started and where it i
 <img width="864" height="303" alt="Screenshot 2026-05-17 194233" src="https://github.com/user-attachments/assets/adfc576c-2b12-4eb8-87d4-7c5d20ca2fd8" />
 
 This command connects RMAN to the current database.
+
+**What is LIST BACKUP?**
+
+👉 LIST BACKUP command is used to display information about existing backups in Oracle Database
+
+<img width="1275" height="415" alt="delet backup  " src="https://github.com/user-attachments/assets/1623c7e1-b6e1-44fe-a101-63fb4d17f14e" />
+
+**RMAN> delete backup;**
+
+<img width="632" height="138" alt="n o backup png" src="https://github.com/user-attachments/assets/23c5dcd7-74c2-4c0a-9020-aa1e6ba9b90e" />
