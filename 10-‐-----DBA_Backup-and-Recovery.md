@@ -407,3 +407,34 @@ Handled directory navigation errors and corrected paths.
 sqlplus / as sysdba
 
 ➡️ Connects to Oracle database as SYSDBA.
+
+
+ SQL >desc dba_data_files;
+
+<img width="853" height="440" alt="desc png" src="https://github.com/user-attachments/assets/c76ed714-47ea-4258-b444-075b1bdfdce2" />
+
+Displays structure of datafiles (FILE_NAME, FILE_ID, TABLESPACE_NAME).
+
+Check Datafiles in Database
+
+SELECT FILE_ID, TABLESPACE_NAME, FILE_NAME FROM DBA_DATA_FILES;
+
+<img width="749" height="587" alt="Screenshot 2026-05-18 224643" src="https://github.com/user-attachments/assets/0416c847-5209-4fda-a8da-4e20d7461dc7" />
+
+This query shows:
+
+**FILE_ID → Datafile number**
+
+**TABLESPACE_NAME → Tablespace name**
+
+**FILE_NAME → Physical file location**
+
+👉 Example Output:
+
+SYSTEM    → /u01/app/oracle/oradata/PROD/system01.dbf  
+
+SYSAUX    → /u01/app/oracle/oradata/PROD/sysaux01.dbf  
+
+UNDOTBS1  → /u01/app/oracle/oradata/PROD/undotbs01.dbf  
+
+USERS     → /u01/app/oracle/oradata/PROD/users01.dbf  
