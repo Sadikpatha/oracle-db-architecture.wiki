@@ -351,6 +351,8 @@ cd /u01/app/oracle/fast_recovery_area/PROD/autobackup/
 
 Navigated to Fast Recovery Area (FRA) to check RMAN backup location.
 
+Har folder ek backup date represent karta hai
+
 basc>
 ll
 
@@ -358,8 +360,36 @@ Listed available backup folders and files.
 
 👉 Then moved inside backup folder:
 
-<img width="416" height="42" alt="image" src="https://github.com/user-attachments/assets/c9800b12-839c-4568-938a-cce86e063eae" />
-basc>
+<img width="1062" height="410" alt="image" src="https://github.com/user-attachments/assets/8ccedf75-9155-4858-987a-016874b50e10" />
+
+5. Correct path me wapas gaye
+
+cd /u01/app/oracle/fast_recovery_area/PROD/autobackup/
+
+👉 Phir se correct directory me aaye
+
+6. Correct backup folder open kiya
+
 cd 2026_05_18
+
+👉 Ye latest backup folder hai
+
+7. Backup file verify ki
 ll
 
+👉 Output:
+
+o1_mf_s_1233613136_00pjqtq5_.bkp
+
+👉 Ye file hai:
+
+SPFILE + Control file backup
+Automatically RMAN ne create ki
+
+Navigated to Fast Recovery Area (FRA) to verify backup files.
+Checked autobackup directories based on date.
+
+Verified backup file:
+- Control file and SPFILE autobackup generated successfully.
+
+Handled directory navigation errors and corrected paths.
