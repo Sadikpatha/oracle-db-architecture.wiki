@@ -393,3 +393,17 @@ Verified backup file:
 - Control file and SPFILE autobackup generated successfully.
 
 Handled directory navigation errors and corrected paths.
+
+<img width="797" height="320" alt="oraenv" src="https://github.com/user-attachments/assets/b4151b37-57ec-4f80-b804-8975c64437bb" />
+
+5. Set Oracle Environment
+
+. oraenv
+
+➡️ Sets ORACLE_SID (PROD) and environment variables.
+
+6. Connect to Database
+
+sqlplus / as sysdba
+
+➡️ Connects to Oracle database as SYSDBA.
