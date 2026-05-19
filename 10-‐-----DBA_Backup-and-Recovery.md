@@ -324,3 +324,42 @@ Work
 * Does NOT depend on previous Level 1
 
 * Easier and faster recovery
+
+
+** What is this?**
+
+👉 BACKUP CUMULATIVE INCREMENTAL LEVEL 1 DATABASE; command is used to take a Level 1 cumulative backup in Oracle Database
+
+Command
+
+<img width="902" height="493" alt="incremenetel " src="https://github.com/user-attachments/assets/54708ff5-14b1-474d-8f3e-0ae89f84b446" />
+
+**Work**
+
+* Backs up changes since last Level 0 backup
+
+* Does NOT depend on previous Level 1
+
+* Easier and faster recovery
+
+
+                                                  **Backup Location Check**
+basc>
+cd /u01/app/oracle/fast_recovery_area/PROD/autobackup/
+
+<img width="846" height="150" alt="image" src="https://github.com/user-attachments/assets/fc2aea56-00c1-4aa6-8c4e-f49d75d32144" />
+
+Navigated to Fast Recovery Area (FRA) to check RMAN backup location.
+
+basc>
+ll
+
+Listed available backup folders and files.
+
+👉 Then moved inside backup folder:
+
+<img width="416" height="42" alt="image" src="https://github.com/user-attachments/assets/c9800b12-839c-4568-938a-cce86e063eae" />
+basc>
+cd 2026_05_18
+ll
+
