@@ -239,3 +239,15 @@ Recovery completed
 **SQL> shutdown immediate;**
 
 <img width="307" height="132" alt="step 26 shutdown database" src="https://github.com/user-attachments/assets/ca6e233a-181c-4dbd-9116-1203322213ff" />
+
+**Step 6: Open RMAN**
+
+**rman target /**
+
+<img width="861" height="238" alt="step 27 open rman" src="https://github.com/user-attachments/assets/b844183c-9980-40ba-9bae-17a3c13c1989" />
+
+**Step 7: Startup and Mount Database**
+
+**RMAN> startup mount;**
+
+<img width="513" height="271" alt="step 28 startup dadabase in mount mode " src="https://github.com/user-attachments/assets/b75af25c-2068-46d9-9a24-78a695ad2e27" />
