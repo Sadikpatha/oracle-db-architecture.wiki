@@ -111,4 +111,56 @@ archive log list output
 
 <img width="307" height="137" alt="step 11 restore spfile " src="https://github.com/user-attachments/assets/e7b2c961-7255-4d99-8dda-98a1d0dbbf33" />
 
+**Step 6: Restore SPFILE from Autobackup**
+
+RMAN> restore spfile from '/u01/app/oracle/fast_recovery_area/PROD/autobackup/2026_05_25/o1_mf_s_1234179209_o17skkm1_.bkp';
+
+**Step 7: Shutdown Instance**
+
+**RMAN> shutdown immediate;**
+
+<img width="685" height="155" alt="step shutown immediate 12png" src="https://github.com/user-attachments/assets/7db737d2-00a8-4407-ba00-633ac8a46ec0" />
+
+Instance shutdown
+
+**Step 8: Start Database Normally**
+
+**RMAN> startup**
+
+<img width="508" height="316" alt="step start database normally 13" src="https://github.com/user-attachments/assets/2a3e6e91-ef14-4911-9ad0-fe55d6491446" />
+
+* Instance Started
+
+* Database Mounted
+
+* Database Opened
+
+###                                   Step 9: Exit RMAN
+
+
+
+                    ###  Oracle Control File Recovery using RMAN – PROD Database
+
+**Step 1: Check Control File Locations**
+
+<img width="521" height="187" alt="step 13 ke niche   conn sysdba " src="https://github.com/user-attachments/assets/a3f45232-edf1-4de4-b3c6-253d9b6e565d" />
+
+**SQL> select name from v$controlfile;**
+
+<img width="880" height="166" alt="step 14 chek control file " src="https://github.com/user-attachments/assets/257cab68-b05e-4aad-8b65-fe46d423a6c3" />
+
+**Step 3: Abort Database**
+
+**SQL> shutdown abort**
+
+<img width="288" height="42" alt="step 16 abort datbase png" src="https://github.com/user-attachments/assets/970094bb-d41b-4924-b770-75a30a11739c" />
+
+
+**Step 4: Open RMAN**
+
+[oracle@localhost ~]$ rman target /
+
+
+<img width="880" height="208" alt="step 17 open rman " src="https://github.com/user-attachments/assets/ab1c568d-49bf-4d8b-9851-ea0585b7bdac" />
+
 
