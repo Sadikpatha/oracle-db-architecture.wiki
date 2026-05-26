@@ -158,9 +158,55 @@ Instance shutdown
 
 **Step 4: Open RMAN**
 
-[oracle@localhost ~]$ rman target /
+[oracle@localhost ~]$ **rman target /**
 
 
 <img width="880" height="208" alt="step 17 open rman " src="https://github.com/user-attachments/assets/ab1c568d-49bf-4d8b-9851-ea0585b7bdac" />
 
+RMAN connected successfully
 
+**Step 5: Start Database in NOMOUNT Mode**
+
+RMAN> startup nomount;
+
+<img width="497" height="297" alt="step 18 png startup nomanut" src="https://github.com/user-attachments/assets/7a45fc53-aeac-4618-9fc7-5b66c40e31fc" />
+
+**Step 6: Restore Control File from Autobackup**
+
+RMAN> restore controlfile from '/u01/app/oracle/fast_recovery_area/PROD/autobackup/2026_05_25/o1_mf_s_1234179209_o17skkm1_.bkp';
+
+<img width="1392" height="307" alt="step 19 restore controlfile file from aupng" src="https://github.com/user-attachments/assets/19b758a9-4d79-48cc-ac47-5c9df8cfe83d" />
+
+**Step 7: Mount Database**
+
+**RMAN> alter database mount;**
+
+<img width="348" height="121" alt="step 20 mount datbase png" src="https://github.com/user-attachments/assets/2d948dd1-4117-4d0c-8b02-83a89b269fe1" />
+
+**Step 8: Restore Database**
+
+**RMAN> restore database;**
+
+<img width="1101" height="655" alt="step 21 restro datbase " src="https://github.com/user-attachments/assets/62c6d13c-76c1-4371-a336-4fd74d455ede" />
+
+<img width="1780" height="338" alt="step 21 finished restre" src="https://github.com/user-attachments/assets/d940c0ec-12b0-4c06-8fd5-697145bfc986" />
+
+**This step restores all database datafiles from RMAN backup.**
+
+**Step 9: Recover Database**
+
+**RMAN> recover database;**
+
+<img width="1205" height="307" alt="step 22 recover database " src="https://github.com/user-attachments/assets/f67797cc-2439-44ba-8b7d-f4087b2470dc" />
+
+Recovery completed
+
+**Archivelogs applied successfully for recovery.**
+
+**Step 10: Open Database**
+
+**RMAN> alter database open;**
+
+<img width="777" height="177" alt="step 23 open database " src="https://github.com/user-attachments/assets/c8aad371-422f-4d41-b747-876fcd968d78" />
+
+                           ##           Exit RMAN
