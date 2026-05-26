@@ -210,3 +210,32 @@ Recovery completed
 <img width="777" height="177" alt="step 23 open database " src="https://github.com/user-attachments/assets/c8aad371-422f-4d41-b747-876fcd968d78" />
 
                            ##           Exit RMAN
+
+**Step 1: Check Archive Log Mode**
+
+**SQL> archive log list;**
+
+<img width="630" height="195" alt="step 24 chek archive log mode " src="https://github.com/user-attachments/assets/11fcf099-0ceb-4d92-9b6a-cd3e705938ad" />
+
+* Database in ARCHIVELOG mode
+
+* Automatic archival enabled
+
+**Step 2: Check Datafile Locations**
+
+**SQL> select name from v$datafile;**
+
+<img width="462" height="203" alt="step 25 check datafile location" src="https://github.com/user-attachments/assets/7556e263-979b-4a68-8d2b-038492078d57" />
+
+**output:**
+
+**Step 3: Simulate Datafile Loss**
+
+**rm -rf /u01/app/oracle/oradata/PROD/users01.dbf**
+
+
+**Step 4: Database Error After Datafile Loss**
+
+**SQL> shutdown immediate;**
+
+<img width="307" height="132" alt="step 26 shutdown database" src="https://github.com/user-attachments/assets/ca6e233a-181c-4dbd-9116-1203322213ff" />
