@@ -251,3 +251,41 @@ Recovery completed
 **RMAN> startup mount;**
 
 <img width="513" height="271" alt="step 28 startup dadabase in mount mode " src="https://github.com/user-attachments/assets/b75af25c-2068-46d9-9a24-78a695ad2e27" />
+
+**Step 4: Restore Database**
+
+**RMAN> restore database;**
+
+<img width="1792" height="448" alt="step 29 restore database " src="https://github.com/user-attachments/assets/a5ca399e-d3fd-40a7-a1c7-33ef959682e3" />
+
+**This command restores all database datafiles from RMAN backup.**
+
+**Step 5: Recover Database**
+
+<img width="1202" height="322" alt="step 30 recover database png" src="https://github.com/user-attachments/assets/390e6721-8129-4d13-9fac-68761d369d42" />
+
+Archivelogs applied successfully.
+
+**Step 6: Open Database**
+
+**RMAN> alter database open;**
+
+**Step 7: Exit RMAN**
+
+Step 7: Exit RMAN
+
+**Step 1: Connect as SYSDBA**
+
+**SQL> conn /as sysdba**
+
+<img width="238" height="80" alt="step 31 connect as sysdba " src="https://github.com/user-attachments/assets/8baed5a3-a94c-4c15-8186-b1c0825c4267" />
+
+SYSDBA connected
+
+**Step 2: Describe DBA_DATA_FILES View**
+
+**SQL> desc dba_data_files;**
+
+<img width="748" height="430" alt="step 31 describe dba dat file view png" src="https://github.com/user-attachments/assets/c4d590c1-709c-45c1-9566-254f5c1e3728" />
+
+**Full column structure outp**
