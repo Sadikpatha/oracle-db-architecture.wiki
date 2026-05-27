@@ -319,3 +319,31 @@ RMAN> restore datafile 7;
 
 <img width="1781" height="352" alt="image" src="https://github.com/user-attachments/assets/40d218d1-c86c-479a-8ef4-0c0acc9863c8" />
 
+**Restore completed message**
+
+**Step 6: Recover Datafile**
+
+RMAN> recover datafile 7;
+
+<img width="1268" height="338" alt="image" src="https://github.com/user-attachments/assets/32bbb460-657a-45c5-a4ea-4a0bd78c1c13" />
+
+Recovery completed using archive logs:
+
+Sequence 22
+
+Sequence 23
+
+**Step 7: Exit RMAN**
+
+RMAN> exit
+
+**Step 8: Bring Datafile Online**
+
+**SQL> alter database datafile 7 online;**
+
+<img width="422" height="123" alt="image" src="https://github.com/user-attachments/assets/d8bb702a-67f0-4707-aa91-e2712e90db49" />
+
+Datafile online successfully
+
+**Step 9: Verify Table Access**
+
