@@ -289,3 +289,33 @@ SYSDBA connected
 <img width="748" height="430" alt="step 31 describe dba dat file view png" src="https://github.com/user-attachments/assets/c4d590c1-709c-45c1-9566-254f5c1e3728" />
 
 **Full column structure outp**
+
+**SQL> select FILE_ID, FILE_NAME from dba_data_files;**
+
+<img width="598" height="213" alt="image" src="https://github.com/user-attachments/assets/a003dcb5-0d15-4cac-b716-a8c343aad5ab" />
+
+* * Datafile ID
+
+* * Datafile path/location
+
+**Step 3: Offline Datafile Correctly**
+
+SQL> alter datafile '/u01/app/oracle/oradata/PROD/users01.dbf' offline;
+
+<img width="876" height="93" alt="image" src="https://github.com/user-attachments/assets/37373c5f-de71-4c65-a360-d6b00c73b978" />
+
+**Step 4: Open RMAN**
+
+**SQL> !rman target /**
+
+<img width="852" height="240" alt="image" src="https://github.com/user-attachments/assets/94e1770d-70c4-45a8-beb2-96218542bf05" />
+
+**RMAN connected successfully**
+
+
+**Step 5: Restore Missing Datafile**
+
+RMAN> restore datafile 7;
+
+<img width="1781" height="352" alt="image" src="https://github.com/user-attachments/assets/40d218d1-c86c-479a-8ef4-0c0acc9863c8" />
+
