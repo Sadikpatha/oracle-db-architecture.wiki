@@ -345,5 +345,14 @@ RMAN> exit
 
 Datafile online successfully
 
-**Step 9: Verify Table Access**
+**: Verify Table Access**
 
+Step 2: Verify SCOTT.EMP Table
+
+**SQL> select * from scott.emp;**
+
+<img width="943" height="398" alt="Screenshot 2026-05-27 223827" src="https://github.com/user-attachments/assets/6686c3e9-957d-4bc3-898d-5a5ba32de12c" />
+
+**Verify database access after datafile recovery**
+
+**Check EMP table records**
