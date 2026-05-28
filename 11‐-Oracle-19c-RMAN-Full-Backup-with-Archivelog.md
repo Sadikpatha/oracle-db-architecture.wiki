@@ -415,7 +415,22 @@ rm control03.ctl
 
 Final ll output after delete
 
+Oracle Datafile Deletion Simulation – PROD Database
+
+**Step 1: Remove All Datafiles**
+
+[oracle@localhost PROD]$ rm *.dbf
+
 <img width="805" height="67" alt="rm dbf 7" src="https://github.com/user-attachments/assets/3a5140af-9f63-4168-ac1f-0537a5bd1c57" />
 
+
+**Step 2: Verify Datafiles Deleted**
+
+[oracle@localhost PROD]$ ls -ltr
+
 <img width="807" height="343" alt="ls ltr " src="https://github.com/user-attachments/assets/ccbb112e-0960-40ae-9c19-14506700761b" />
+
+
+Simulated complete Oracle 19c database datafile loss by deleting all .dbf files from the PROD database directory.
+
 
