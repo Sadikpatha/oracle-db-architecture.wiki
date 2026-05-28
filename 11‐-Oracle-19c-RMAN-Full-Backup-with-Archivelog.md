@@ -356,3 +356,66 @@ Step 2: Verify SCOTT.EMP Table
 **Verify database access after datafile recovery**
 
 **Check EMP table records**
+
+cd /u01/app/oracle/product/19.0.0/dbhome_1/dbs
+
+ll
+
+**Ab spfileprod.ora dikh jayega.**
+
+Fir delete karo:
+
+**rm spfileprod.ora initprod.ora**
+
+ll
+
+cd command
+
+ll before delete
+
+rm spfileprod.ora initprod.ora
+
+Final ll output after delete
+
+cd /u01/app/oracle/oradata/PROD
+
+<img width="803" height="576" alt="rm control01" src="https://github.com/user-attachments/assets/8675a4cd-ad49-49f9-a310-d22099fbcb16" />
+
+ll
+
+Ab control01.ctl dikh jayega.
+
+Fir delete karo:
+
+**rm control01.ctl**
+
+**Fir verify:**
+
+ll
+
+<img width="820" height="500" alt="final ll output aftr deletion" src="https://github.com/user-attachments/assets/f37de612-1202-4d62-8ade-31d9c76808cb" />
+
+**Final ll output after deletion**
+
+cd /u02
+
+ll
+
+<img width="766" height="115" alt="rm control file 02   5" src="https://github.com/user-attachments/assets/bfcd5fa8-80c6-41e7-a237-f64ef51e78f2" />
+
+rm control03.ctl
+
+<img width="773" height="97" alt="rm control 03" src="https://github.com/user-attachments/assets/5802f074-4045-4c55-aeed-4bc59a61485e" />
+
+/u02 directory
+
+ll output showing control03.ctl
+
+rm control03.ctl
+
+Final ll output after delete
+
+<img width="805" height="67" alt="rm dbf 7" src="https://github.com/user-attachments/assets/3a5140af-9f63-4168-ac1f-0537a5bd1c57" />
+
+<img width="807" height="343" alt="ls ltr " src="https://github.com/user-attachments/assets/ccbb112e-0960-40ae-9c19-14506700761b" />
+
