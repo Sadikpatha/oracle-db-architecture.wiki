@@ -92,3 +92,87 @@ Now the job state becomes NOT RUNNING.
 
 **6. Resume a Stopped EXPDP Job (ATTACH)**
 
+**6.1 Attach to Existing Job**
+
+expdp system/oracle attach=SYS_EXPORT_FULL_01
+
+we will get the EXPORT> prompt.
+
+6.2 Resume the Job
+
+EXPORT> START
+
+**7. Stop EXPDP Job from Another User Session**
+
+**If another user is asked to stop the job:**
+
+If another user is asked to stop the job:
+
+SELECT owner_name,
+       job_name,
+       operation,
+       job_mode,
+       state
+FROM dba_datapump_jobs;
+
+7.2 Attach to Job
+
+expdp system/oracle attach=SYS_EXPORT_FULL_01
+
+7.3 Stop the Job
+
+EXPORT> STOP
+YES
+
+**8. Parameter File (PARFILE)**
+
+8.1 What is a **PARFILE?**
+
+A parameter file .par stores EXPDP parameters in a file instead of typing a long command.
+
+This is recommended in real projects.
+
+8.2 Create PARFILE
+
+cd /u02/expdp
+vi full_exp.par
+
+* Add the following:
+
+directory=sha
+dumpfile=full_orcl.dmp
+logfile=full_orcl.log
+full=y
+job_name=full_exp_1
+
+* Save and exit.
+
+chmod 775 full_exp.par
+
+8.3 Run EXPDP Using PARFILE
+
+. oraenv
+ORACLE_SID=orcl
+
+expdp system/oracle parfile=/u02/expdp/full_exp.par
+
+**9. Useful Views for Data Pump**
+
+9.1 Check Data Pump Jobs
+
+SELECT owner_name,
+       job_name,
+       operation,
+       job_mode,
+       state
+FROM dba_datapump_jobs;
+
+9.2 Check Directories
+
+DESC dba_directories;
+
+SELECT owner,
+       directory_name,
+       directory_path
+FROM dba_directories;
+
