@@ -145,4 +145,129 @@ Purpose
 SELECT NAME, FLASHBACK_ON FROM V$DATABASE; is used to display the current database name and verify whether the Flashback Database feature is enabled. This is one of the first verification commands before performing Flashback Database operations.
 
 
+<img width="635" height="238" alt="step 3" src="https://github.com/user-attachments/assets/3244861c-316d-4e31-882b-8f5c9b16d071" />
+
+Check Recovery Area Parameters
+Command
+SHOW PARAMETER RECO;
+
+Purpose
+
+SHOW PARAMETER RECO; command का उपयोग Recovery Area (Fast Recovery Area - FRA) से संबंधित parameters देखने के लिए किया जाता है।
+
+यह command Recovery Area की Location और Size की जानकारी देता है।
+
+Why Do We Use It?
+Fast Recovery Area (FRA) की Location check करने के लिए।
+FRA का Size check करने के लिए।
+Flashback Database Configure करने से पहले Verification के लिए।
+Backup, Archive Log और Flashback Logs कहाँ Store हो रहे हैं, यह जानने के लिए।
+
+SHOW PARAMETER RECO; is used to display the Fast Recovery Area (FRA) configuration, including its location and maximum size. This command is commonly used before enabling Flashback Database and configuring RMAN backups.
+
+
+<img width="325" height="85" alt="step 4png" src="https://github.com/user-attachments/assets/a93e6d3c-1a7a-43b6-bedb-82152b2a5f10" />
+
+Open the Database
+Command
+
+Open the Database
+Command
+
+Purpose
+
+ALTER DATABASE OPEN; command का उपयोग MOUNT Mode में मौजूद Database को OPEN Mode में लाने के लिए किया जाता है।
+
+जब Database MOUNT Mode में होता है, तब Users Database को Access नहीं कर सकते। इस command के बाद Database सामान्य (READ WRITE) Mode में उपलब्ध हो जाता है।
+
+Why Do We Use It?
+Database को Normal Operation में लाने के लिए।
+Users को Database Access देने के लिए।
+Startup MOUNT के बाद Database Open करने के लिए।
+Maintenance या Recovery के बाद Database को चालू करने के लिए।
+
+
+ALTER DATABASE OPEN; is used to open a mounted Oracle database and make it available for normal user access. After executing this command, the database enters READ WRITE mode and users can perform SQL operations.
+
+
+<img width="1726" height="506" alt="step 6" src="https://github.com/user-attachments/assets/ee148bca-8789-49ac-a492-fee843a9d7b0" />
+
+Connect to SCOTT User
+Command
+
+Connect to SCOTT User
+Command
+
+Purpose
+
+CONN SCOTT/TIGER command का उपयोग SCOTT User में Login (Connect) करने के लिए किया जाता है।
+
+SCOTT = Oracle का Sample User (Schema)
+TIGER = SCOTT User का Password
+
+Why Do We Use It?
+SCOTT Schema में Login करने के लिए।
+Oracle SQL का Practice करने के लिए।
+Tables (EMP, DEPT, BONUS, SALGRADE) पर SQL Commands चलाने के लिए।
+Oracle DBA और SQL Training में सबसे अधिक उपयोग किया जाता है।
+
+CONN SCOTT/TIGER (or CONNECT SCOTT/TIGER) is used to connect to the SCOTT sample schema in Oracle Database. After connecting, users can practice SQL queries and work with sample tables such as EMP and DEPT.
+
+<img width="376" height="313" alt="step 7" src="https://github.com/user-attachments/assets/5b348a44-0e53-4240-b4ce-78417cddc1f4" />
+
+Display All Records from SALGRADE Table
+Command
+
+SELECT * FROM SALGRADE;
+
+Purpose
+
+SELECT * FROM SALGRADE; command का उपयोग SALGRADE Table के सभी Records और सभी Columns को देखने के लिए किया जाता है।
+
+What is SALGRADE Table?
+
+SALGRADE Oracle के SCOTT Sample Schema की एक Table है।
+
+इस Table में Salary (वेतन) के अनुसार Grade (Salary Grade) की जानकारी होती है।
+
+SELECT * FROM SALGRADE; is used to display all records from the SALGRADE table. This table stores salary grade information, including the minimum and maximum salary range for each grade. It is commonly used with the EMP table to determine an employee's salary grade.
+
+<img width="457" height="101" alt="step 8" src="https://github.com/user-attachments/assets/4883ae88-24e2-4fa4-af18-e3a88a7a9488" />
+
+
+Describe SALGRADE Table
+Command
+
+DESC SALGRADE;
+
+Purpose
+
+DESC SALGRADE; command का उपयोग SALGRADE Table की Structure (Columns) देखने के लिए किया जाता है।
+
+यह command बताती है कि Table में कौन-कौन से Columns हैं और उनका Data Type क्या है।
+
+DESC SALGRADE; is used to display the structure of the SALGRADE table. It shows the column names, data types, and basic schema information. DBAs and developers commonly use this command to understand the table structure before writing SQL queries.
+
+
+<img width="940" height="95" alt="step 9" src="https://github.com/user-attachments/assets/18adefdd-7145-43b4-9b46-02ebfc11e5a5" />
+
+
+<img width="758" height="80" alt="step 10" src="https://github.com/user-attachments/assets/94c65794-8fd8-4694-870d-9238a7f08e4b" />
+
+SHOW RECYCLEBIN
+Command
+SHOW RECYCLEBIN;
+
+Purpose
+
+SHOW RECYCLEBIN; command का उपयोग Recycle Bin में मौजूद Dropped Tables और Objects को देखने के लिए किया जाता है।
+
+जब आप किसी Table को DROP करते हैं (बिना PURGE के), तो Oracle उसे Permanently Delete नहीं करता, बल्कि Recycle Bin में भेज देता है।
+
+Why Do We Use It?
+Recycle Bin में मौजूद Dropped Tables देखने के लिए।
+गलती से Delete हुई Table को Recover करने के लिए।
+Flashback Drop करने से पहले Object का नाम जानने के लिए।
+
+SHOW RECYCLEBIN; is used to display all dropped objects currently stored in the Oracle Recycle Bin. It helps DBAs identify tables that can be recovered using the Flashback Drop feature.
 
