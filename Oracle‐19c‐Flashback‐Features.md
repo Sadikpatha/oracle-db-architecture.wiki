@@ -96,4 +96,53 @@ Undo SQL
 
 Note: Flashback Transaction Query Data Restore नहीं करता, बल्कि Transaction History दिखाता है।
 
+Why Do We Use Flashback Transaction Query?
+
+Flashback Transaction Query का उपयोग तब किया जाता है जब DBA को पता लगाना हो कि:
+
+Data किसने बदला?
+कब बदला?
+कौन-सा Transaction था?
+उसे Undo कैसे करें?
+
+
+<img width="717" height="742" alt="step1" src="https://github.com/user-attachments/assets/d73b8015-2edf-48c0-a44a-3d8c290daa54" />
+
+DESC V$DATABASE
+Command
+
+**DESC V$DATABASE;**
+
+
+Purpose
+
+DESC V$DATABASE command का उपयोग V$DATABASE View की Structure (Columns) देखने के लिए किया जाता है।
+
+यह command बताती है कि V$DATABASE view में कौन-कौन से columns उपलब्ध हैं और उनका data type क्या है।
+
+Why We Use It?
+Database Information देखने के लिए
+Database Name जानने के लिए
+Database ID (DBID) देखने के लिए
+Open Mode जानने के लिए
+Log Mode (ARCHIVELOG/NOARCHIVELOG) देखने के लिए
+Flashback Status देखने के लिए
+Database Role (PRIMARY/STANDBY) देखने के लिए
+
+
+<img width="511" height="133" alt="step 2" src="https://github.com/user-attachments/assets/ac91d59a-f48e-4017-abab-fff87ec11988" />
+
+Check Database Name and Flashback Status
+Command
+
+SELECT NAME, FLASHBACK_ON
+FROM V$DATABASE;
+
+Purpose
+
+इस command का उपयोग Database का Name और Flashback Database Enable है या नहीं यह check करने के लिए किया जाता है।
+
+SELECT NAME, FLASHBACK_ON FROM V$DATABASE; is used to display the current database name and verify whether the Flashback Database feature is enabled. This is one of the first verification commands before performing Flashback Database operations.
+
+
 
